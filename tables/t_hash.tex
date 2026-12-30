@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Finding a hidden number of 16 digits in a screenshot when plain SHA-256 hashes of the hidden tiles are public.}\label{tab:hash}
+\begin{tabular}{lrr}
+\toprule
+Tile size & Number found & Guesses (mean) \\
+\midrule
+$8\times8$ & 20 of 20 & 160 \\
+$16\times16$ & 20 of 20 & 790 \\
+$32\times32$ & 20 of 20 & 5,650 \\
+$64\times64$ & 0 of 3 & 112,220 (stopped) \\
+$16\times16$, photo noise & 0 of 20 & stopped at once \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize The attacker knows the font and the place of the text. The last row adds Gaussian noise with a standard deviation of 1.5 to imitate a camera. With our commitments the attacker would also have to guess a 256-bit key for every tile.}
+\end{table}

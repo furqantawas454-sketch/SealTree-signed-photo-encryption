@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Hiding all marked faces in 3,220 photos of WIDER FACE (mean values).}\label{tab:faces}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Tile & Tiles & Hidden tiles & Keys & Keys (95\%) & Lock (KB) & Erase (KB) & Too much hidden (\%) \\
+\midrule
+$8\times8$ & 14,159 & 1,295 & 256 & 605 & 50.3 & 16.8 & 0.8 \\
+$16\times16$ & 3,551 & 355 & 130 & 288 & 16.1 & 8.3 & 1.8 \\
+$32\times32$ & 896 & 105 & 65 & 128 & 5.8 & 4.0 & 3.9 \\
+$64\times64$ & 226 & 35 & 31 & 54 & 2.4 & 2.0 & 8.2 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Lock, erase: extra data when the faces are locked or erased. Keys (95\%): 95\% of the photos need at most this many keys. Extra data: keys, commitments or hashes, signature and header, without the encrypted tiles. Too much hidden: part of the photo that is hidden only because whole tiles are used.}
+\end{table}

@@ -1,0 +1,15 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{JPEG mode on 200 photos of WIDER FACE: change of the file size against the original JPEG file (\%), and what tile sizes show.}\label{tab:jpeg}
+\begin{tabular}{lrrrrrr}
+\toprule
+Tile & No padding & Size list & Equal sizes & Size list, faces erased & Bits per tile & Correlation \\
+\midrule
+$16\times16$ & +17.0 & +51.6 & +226.0 & +43.4 & 1.67 & 0.74 \\
+$32\times32$ & +3.7 & +23.6 & +167.0 & +10.4 & 2.42 & 0.86 \\
+$64\times64$ & +0.3 & +19.8 & +122.0 & $-$0.7 & 2.33 & 0.83 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Bits per tile: entropy of the padded tile sizes with the size list. Correlation: rank correlation between the padded size and the detail in the tile. With equal sizes both are zero.}
+\end{table}

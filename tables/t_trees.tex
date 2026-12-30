@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Mean number of keys for the visible part of a $128\times128$ grid with different hidden shapes and different key trees.}\label{tab:trees}
+\begin{tabular}{lrrrrrr}
+\toprule
+Hidden shape & Hidden tiles & Quadtree & Alternating & Hilbert & Row by row & One key per tile \\
+\midrule
+Square & 441 & 102 & 75 & 75 & 154 & 15,943 \\
+Wide box & 399 & 150 & 84 & 111 & 49 & 15,985 \\
+Tall box & 399 & 142 & 130 & 106 & 406 & 15,985 \\
+Disc & 437 & 108 & 80 & 79 & 164 & 15,947 \\
+Diagonal strip & 451 & 191 & 138 & 143 & 286 & 15,933 \\
+Ten small boxes & 415 & 331 & 242 & 239 & 443 & 15,969 \\
+Scattered single tiles & 443 & 2,816 & 1,951 & 1,950 & 1,953 & 15,941 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\footnotesize Mean of 100 random positions. Alternating: binary tree that halves the photo in turn along both directions. Hilbert: binary tree along a Hilbert curve. Row by row: binary tree over the tiles in reading order.}
+\end{table}

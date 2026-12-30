@@ -1,0 +1,9 @@
+{
+ "RectTested": 22496.0,
+ "RectBad": 0.0,
+ "RectOver": 0.0,
+ "UnionBad": 0.0,
+ "UnionTested": 300.0,
+ "MeanErrMax": 3.241861257883072,
+ "BinErrMax": 8.76698875600277
+}
